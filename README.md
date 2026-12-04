@@ -6,7 +6,7 @@ Git status badges and per-file history in the macOS Finder.
 Open it, drag Hindsight to Applications, and open it once.
 
 macOS 12 or later, Apple silicon and Intel. Signed and notarized by Apple.
-2-month free trial; the Finder badges stay free after it.
+Early access: free for 2 months, and the trial does not lock before licenses are on sale (planned €1.99 per Mac). The Finder badges stay free.
 
 More: https://congruent-tech.github.io/en/products/hindsight/
 
